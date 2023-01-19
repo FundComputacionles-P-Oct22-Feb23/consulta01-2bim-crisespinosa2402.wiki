@@ -10,5 +10,8 @@
 ![Captura de pantalla (12)](https://user-images.githubusercontent.com/115649783/213291187-c6548872-b56b-4308-9253-d5993cd2b8ae.png)
 ![Captura de pantalla (16)](https://user-images.githubusercontent.com/115649783/213293441-95f04476-d231-4d65-a0ce-710b4d883d45.png)
 
+**Bibliografia:**
+
+_Todas las versiones de Windows a lo largo de la historia.(23 de diciembre, 2022).En adslzone. https://www.adslzone.net/noticias/streaming-tv/dazn-canal-prime-video/_
 
 
