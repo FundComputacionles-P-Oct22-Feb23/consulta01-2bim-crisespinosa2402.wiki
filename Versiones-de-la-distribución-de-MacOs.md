@@ -4,4 +4,6 @@
 ![Captura de pantalla (10)](https://user-images.githubusercontent.com/115649783/213509052-1dd14437-7939-403e-a46a-e5fb5b9238ba.png)
 ![Captura de pantalla (11)](https://user-images.githubusercontent.com/115649783/213509131-07ebeb74-997b-4c73-9c76-da0036016632.png)
 
+**Bibliografia:**
 
+_macOS.(16 ene 2023).En Wikipedia. https://es.wikipedia.org/wiki/MacOS_
