@@ -11,4 +11,8 @@
 ![Captura de pantalla (30)](https://user-images.githubusercontent.com/115649783/213510695-7a2e5f58-610c-4580-841e-e15b641dce99.png)
 ![Captura de pantalla (44)](https://user-images.githubusercontent.com/115649783/213360984-dc5e5967-acea-4acb-8604-cf4d8afe5bb7.png)
 
+**Bibliografia:**
+
+_Distribución Linux.(1 ene 2023).En Wikipedia. https://es.wikipedia.org/wiki/Distribuci%C3%B3n_Linux_
+
 
